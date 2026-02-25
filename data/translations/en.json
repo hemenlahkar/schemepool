@@ -1,0 +1,58 @@
+{
+  "app": {
+    "title": "SchemePool",
+    "description": "Find government schemes you may be eligible for, with step-by-step guidance in your language."
+  },
+  "form": {
+    "age": {
+      "label": "Your age",
+      "placeholder": "Enter your age"
+    },
+    "income": {
+      "label": "Annual income range",
+      "options": {
+        "lt1": "Less than ₹1,00,000",
+        "1to3": "₹1,00,000 - ₹3,00,000",
+        "3to5": "₹3,00,001 - ₹5,00,000",
+        "gt5": "Above ₹5,00,000"
+      }
+    },
+    "occupation": {
+      "label": "Occupation",
+      "options": {
+        "farmer": "Farmer",
+        "student": "Student",
+        "senior": "Senior Citizen",
+        "general": "General",
+        "other": "Other"
+      }
+    },
+    "location": {
+      "label": "State / UT",
+      "placeholder": "Select your state"
+    },
+    "submit": "Find Schemes",
+    "disclaimer": "This tool helps you discover schemes you *may* be eligible for. It does not guarantee approval or benefits."
+  },
+  "results": {
+    "title": "Schemes you may be eligible for",
+    "noSchemes": "No schemes match your criteria. Try adjusting your inputs.",
+    "viewDetails": "View Details"
+  },
+  "scheme": {
+    "documents": "Required Documents",
+    "steps": "Step-by-Step Guide",
+    "officialLink": "Official Website",
+    "disclaimer": "This information is based on publicly available data. Eligibility is not guaranteed. Always verify on the official website before applying.",
+    "back": "← Back to results"
+  },
+  "footer": {
+    "source": "Data from official government sources (myscheme.gov.in, state portals)",
+    "lastUpdated": "Last updated: March 2026"
+  },
+  "language": {
+    "en": "English",
+    "hi": "हिन्दी",
+    "as": "অসমীয়া"
+  }
+}
